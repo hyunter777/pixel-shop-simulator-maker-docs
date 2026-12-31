@@ -2,7 +2,7 @@
 
 **A complete pixel-art shop game and its editor, for Unity 6**
 
-Stock the shelves, set the prices, decorate the shop and serve your visitors through the rush. Then change everything in one window, the **Shop Studio**, without code.
+Stock the shelves, set the prices, decorate the shop and serve your visitors through the rush. Then change everything in one window, the **Shop Studio**, and build your own ideas on top in C#.
 
 ![A big shop in the sample game Hero's Corner](assets/images/shop.png)
 

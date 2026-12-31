@@ -1,6 +1,6 @@
 # For programmers
 
-You need no code to make a game. This page is for those who want to add something.
+The full C# source is in the package. This page shows where things are and how to add features of your own.
 
 ## Assemblies
 
